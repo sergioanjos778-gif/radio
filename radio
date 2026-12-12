@@ -1,0 +1,98 @@
+{
+  "stream_url": "https://server23.srvsh.com.br:7186/stream",
+  "app_name": "Cachoeira Web Rádio",
+  "logo_url": "https://i.ibb.co/WpjWpd5m/cachoeira.jpg",
+  "background_url": "https://i.postimg.cc/xTBSHXnF/fundof.jpg",
+  "bg_tint_color": "#00254d",
+  "bg_tint_opacity": 0.10,
+  "live_badge_text": " Ao Vivo",
+  "live_badge_color": "#09001d",
+  "accent_color": "#000d13",
+  "autoplay": true,
+  "enable_banners": true,
+  "enable_social": true,
+  "enable_metadata": true,
+  "enable_album_art": false,
+  "enable_album_view": true,
+  "banner_interval_ms": 7000,
+  "sponsor_label": "Colaboradores",
+  
+"enable_tv": false,
+  "tv_url": "",
+  "tv_label": "TV Ao Vivo",
+
+ 
+  "banners": [
+    {
+      "title": "PATROCINADOR 1",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
+      "click_url": " "
+    },
+    {
+      "title": "PATROCINADOR 2",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
+      "click_url": ""
+    },
+    {
+      "title": "PATROCINADOR 3",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
+      "click_url": "https://"
+    },
+    {
+      "title": "PATROCINADOR 4",
+      "subtitle": "Clique e fale no WhatsApp",
+      "bg_color": "#FDCB03",
+      "text_color": "#000000",
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
+      "click_url": " "
+    },
+    {
+      "title": "",
+      "subtitle": "",
+      "bg_color": "#111111",
+      "text_color": "#FFFFFF",
+      "image_url": "https://i.ibb.co/pvkGM8xN/anuncie-aqui.png",
+      "click_url": "https://youtube.com/"
+    }
+  ],
+  "social_icons": [
+    {
+      "icon": "whatsapp",
+      "url": "https://wa.me/5575999404912"
+    },
+
+{
+      "icon": "tiktok",
+      "url": "  "
+    },
+
+    {
+      "icon": "instagram",
+      "url": "https://www.instagram.com/cidad_efmseabra/"
+
+        },
+{
+      "icon": "youtube",
+      "url": "https://youtube.com/@sergiorenatolocutor"
+
+        },
+    {
+      "icon": "facebook",
+      "url": "https://www.facebook.com/cidadefmseabra?mibextid=ZbWKwL"
+
+        },
+    {
+      "icon": "website",
+      "url": "https://cachoeirawebradioseabra.blogspot.com/"
+    }
+  ]
+}
